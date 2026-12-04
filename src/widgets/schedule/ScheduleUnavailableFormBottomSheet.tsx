@@ -1,7 +1,14 @@
 import { Ionicons } from '@expo/vector-icons';
 import { isAxiosError } from 'axios';
 import { useEffect, useState } from 'react';
-import { Pressable, StyleSheet, Switch, TextInput, View } from 'react-native';
+import {
+  Keyboard,
+  Pressable,
+  StyleSheet,
+  Switch,
+  TextInput,
+  View,
+} from 'react-native';
 
 import DateWheelColumn from '@/src/features/auth/ui/DateWheelColumn';
 import { createUnavailable } from '@/src/features/schedule/api/schedule';
@@ -106,6 +113,8 @@ export default function ScheduleUnavailableFormBottomSheet({
   };
 
   const handleSave = () => {
+    Keyboard.dismiss();
+
     if (!hasRequiredValues) {
       setMissingRequiredVisible(true);
       return;
