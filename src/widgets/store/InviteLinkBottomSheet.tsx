@@ -24,8 +24,9 @@ interface InviteLinkBottomSheetProps {
     inviteLink: string,
   ) => void | string | null | Promise<void | string | null>;
 }
-const INVITE_LINK_PATTERN =
-  /^https:\/\/www\.nanaly-schedule\.com\/invite\/.+$/;
+// const INVITE_LINK_PATTERN =
+//   /^https:\/\/www\.nanaly-schedule\.com\/invite\/.+$/;
+const INVITE_LINK_PATTERN = /^https:\/\/nanaly-schedule\.com\/invite\/.+$/;
 
 export default function InviteLinkBottomSheet({
   visible,
